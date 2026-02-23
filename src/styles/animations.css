@@ -1,0 +1,40 @@
+@keyframes tileSpawn {
+  from {
+    transform: translate(
+        calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
+        calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
+      )
+      scale(0);
+  }
+  to {
+    transform: translate(
+        calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
+        calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
+      )
+      scale(1);
+  }
+}
+
+@keyframes tileMerge {
+  0% {
+    transform: translate(
+        calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
+        calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
+      )
+      scale(1);
+  }
+  50% {
+    transform: translate(
+        calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
+        calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
+      )
+      scale(1.2);
+  }
+  100% {
+    transform: translate(
+        calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
+        calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
+      )
+      scale(1);
+  }
+}

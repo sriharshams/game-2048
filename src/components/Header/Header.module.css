@@ -1,0 +1,78 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.titleSection {
+  flex: 1;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: bold;
+  color: #776e65;
+  margin: 0;
+}
+
+.instructions {
+  color: #776e65;
+  margin: 5px 0 0 0;
+  font-size: 14px;
+}
+
+.rightSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.scores {
+  display: flex;
+  gap: 10px;
+}
+
+.scoreBox {
+  background-color: #bbada0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 80px;
+}
+
+.scoreLabel {
+  color: #eee4da;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.scoreValue {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.newGameButton {
+  background-color: #8f7a66;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.newGameButton:hover {
+  background-color: #9f8a76;
+}
+
+.newGameButton:active {
+  background-color: #7f6a56;
+}

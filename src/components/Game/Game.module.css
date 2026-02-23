@@ -1,0 +1,50 @@
+.game {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  align-items: start;
+}
+
+.gameArea {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Responsive layout for medium screens */
+@media (max-width: 1024px) {
+  .game {
+    grid-template-columns: 1fr 240px;
+    gap: 16px;
+    max-width: 800px;
+  }
+}
+
+/* Stack vertically on small screens */
+@media (max-width: 768px) {
+  .game {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+
+  .gameArea {
+    order: 1;
+  }
+
+  /* Sidebar appears below game on mobile */
+  .game > :last-child {
+    order: 2;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .game {
+    padding: 10px;
+  }
+}
