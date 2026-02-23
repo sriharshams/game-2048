@@ -1,17 +1,27 @@
 @keyframes tileSpawn {
-  from {
+  0% {
     transform: translate(
         calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
         calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
       )
-      scale(0);
+      scale(0) rotate(-180deg);
+    opacity: 0;
   }
-  to {
+  60% {
     transform: translate(
         calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
         calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
       )
-      scale(1);
+      scale(1.1) rotate(10deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(
+        calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
+        calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
+      )
+      scale(1) rotate(0deg);
+    opacity: 1;
   }
 }
 
@@ -28,13 +38,46 @@
         calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
         calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
       )
-      scale(1.2);
+      scale(1.15) rotate(5deg);
   }
   100% {
     transform: translate(
         calc(var(--col) * (var(--cell-size) + var(--cell-gap))),
         calc(var(--row) * (var(--cell-size) + var(--cell-gap)))
       )
-      scale(1);
+      scale(1) rotate(0deg);
+  }
+}
+
+@keyframes scoreIncrease {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+    color: #ffd700;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
